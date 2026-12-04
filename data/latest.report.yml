@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.2.34"
   latestRelease: "v2.2.34"
   latestPrerelease: ""
-  collectedAt: 2026-12-03T00:38:17Z
+  collectedAt: 2026-12-04T02:52:58Z
 timeline:
   created: 2025-08-08
   lastCommit: 2026-11-06
@@ -15,76 +15,76 @@ timeline:
   lastRelease: 2026-11-06
   lastPrerelease: 
 popularity:
-  star: 13724
+  star: 13730
   watcher: 26
-  fork: 619
+  fork: 620
   release: 19
   contributor: 127
-  pullRequest: 524
-  issue: 298
+  pullRequest: 525
+  issue: 300
 language:
   TypeScript: 3845813
   JavaScript: 5868
 totalBytes: 3851681
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 1
-    mergedPR: 12
-    openPR: 24
+    mergedPR: 11
+    openPR: 25
     closedIssue: 0
-    openIssue: 5
+    openIssue: 7
     commit: 14
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 4
-    mergedPR: 119
+    mergedPR: 112
     openPR: 36
-    closedIssue: 6
-    openIssue: 17
+    closedIssue: 5
+    openIssue: 19
     commit: 154
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 5
     mergedPR: 157
-    openPR: 49
+    openPR: 50
     closedIssue: 11
-    openIssue: 29
+    openIssue: 31
     commit: 194
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 15
     mergedPR: 234
-    openPR: 62
+    openPR: 63
     closedIssue: 50
-    openIssue: 41
+    openIssue: 43
     commit: 281
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 19
     mergedPR: 326
-    openPR: 80
+    openPR: 81
     closedIssue: 154
-    openIssue: 59
+    openIssue: 61
     commit: 439
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 19
     mergedPR: 351
-    openPR: 82
+    openPR: 83
     closedIssue: 230
-    openIssue: 68
+    openIssue: 70
     commit: 572
 total:
   release: 19
   mergedPR: 351
-  openPR: 82
+  openPR: 83
   closedIssue: 230
-  openIssue: 68
+  openIssue: 70
   commit: 572
 ---
 path: /home/runner/.x-repo/github.com/sirmalloc/ccstatusline
-collectedAt: 2026-12-03T00:38:19Z
+collectedAt: 2026-12-04T02:53:00Z
 loc:
   TypeScript:
     code: 69207
