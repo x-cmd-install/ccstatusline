@@ -36,7 +36,7 @@ Total: **83,579** lines of code across **501** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 13,748 · **Forks**: 620 · **Open issues**: 300 · **Contributors**: 127
+- **Stars**: 13,752 · **Forks**: 621 · **Open issues**: 300 · **Contributors**: 127
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **83,579** lines of code across **501** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 0 | 12 | 0 | 7 | 0 |
-| last60d | 2026-10-08 | 4 | 88 | 35 | 4 | 16 | 98 |
-| 90d | 2026-09-08 | 5 | 154 | 49 | 11 | 29 | 194 |
-| last180d | 2026-06-10 | 15 | 230 | 62 | 50 | 43 | 254 |
-| 360d | 2025-12-12 | 19 | 325 | 80 | 150 | 61 | 439 |
-| last720d | 2024-12-17 | 19 | 351 | 82 | 230 | 70 | 572 |
+| 30d | 2026-11-08 | 0 | 0 | 12 | 0 | 7 | 0 |
+| last60d | 2026-10-09 | 4 | 77 | 34 | 4 | 16 | 98 |
+| 90d | 2026-09-09 | 5 | 154 | 49 | 11 | 29 | 194 |
+| last180d | 2026-06-11 | 15 | 229 | 62 | 50 | 43 | 254 |
+| 360d | 2025-12-13 | 19 | 325 | 80 | 149 | 61 | 439 |
+| last720d | 2024-12-18 | 19 | 351 | 82 | 230 | 70 | 572 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for ccstatusline lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:21:38Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:20:46Z._
