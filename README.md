@@ -36,22 +36,22 @@ Total: **83,579** lines of code across **501** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 13,805 · **Forks**: 629 · **Open issues**: 302 · **Contributors**: 127
+- **Stars**: 13,812 · **Forks**: 629 · **Open issues**: 302 · **Contributors**: 127
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 351 · **Open PRs**: 84 · **Closed issues**: 230 · **Open issues**: 72 · **Commits**: 572
+- **Releases**: 19 · **Merged PRs**: 351 · **Open PRs**: 85 · **Closed issues**: 230 · **Open issues**: 72 · **Commits**: 572
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 11 | 0 | 9 | 0 |
-| last60d | 2026-10-18 | 2 | 58 | 32 | 2 | 11 | 98 |
-| 90d | 2026-09-18 | 4 | 150 | 51 | 11 | 31 | 176 |
-| last180d | 2026-06-20 | 12 | 208 | 61 | 32 | 44 | 248 |
-| 360d | 2025-12-22 | 19 | 325 | 82 | 148 | 63 | 439 |
-| last720d | 2024-12-27 | 19 | 351 | 84 | 230 | 72 | 572 |
+| 30d | 2026-11-18 | 0 | 0 | 12 | 0 | 9 | 0 |
+| last60d | 2026-10-19 | 2 | 58 | 33 | 2 | 11 | 98 |
+| 90d | 2026-09-19 | 4 | 148 | 52 | 11 | 31 | 176 |
+| last180d | 2026-06-21 | 12 | 208 | 62 | 32 | 44 | 248 |
+| 360d | 2025-12-23 | 19 | 325 | 83 | 148 | 63 | 439 |
+| last720d | 2024-12-28 | 19 | 351 | 85 | 230 | 72 | 572 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for ccstatusline lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:36:14Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:59:57Z._
