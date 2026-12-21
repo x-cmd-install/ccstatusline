@@ -46,12 +46,12 @@ Total: **83,579** lines of code across **501** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 12 | 0 | 10 | 0 |
-| last60d | 2026-10-21 | 2 | 58 | 33 | 2 | 12 | 98 |
-| 90d | 2026-09-21 | 4 | 147 | 52 | 11 | 32 | 176 |
-| last180d | 2026-06-23 | 12 | 205 | 61 | 31 | 44 | 248 |
-| 360d | 2025-12-25 | 19 | 324 | 83 | 148 | 64 | 439 |
-| last720d | 2024-12-30 | 19 | 351 | 85 | 230 | 73 | 572 |
+| 30d | 2026-11-21 | 0 | 0 | 12 | 0 | 10 | 0 |
+| last60d | 2026-10-22 | 2 | 57 | 33 | 2 | 12 | 90 |
+| 90d | 2026-09-22 | 4 | 147 | 52 | 10 | 32 | 176 |
+| last180d | 2026-06-24 | 12 | 203 | 61 | 30 | 44 | 248 |
+| 360d | 2025-12-26 | 19 | 324 | 83 | 148 | 64 | 439 |
+| last720d | 2024-12-31 | 19 | 351 | 85 | 230 | 73 | 572 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for ccstatusline lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:42:36Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:34:59Z._
